@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Department Attendance Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Department Attendance Register</h1>
+
+<input type="text" id="searchBox" placeholder="Search Staff" onkeyup="searchStaff()">
+
+<select>
+    <option>All</option>
+    <option>Present</option>
+    <option>Leave</option>
+</select>
+
+<p>Showing 3 Records</p>
+
+<table id="staffTable">
+    <tr>
+        <th>Staff ID</th>
+        <th>Staff Name</th>
+        <th>Status</th>
+    </tr>
+
+    <tr>
+        <td>S101</td>
+        <td>Ravi Kumar</td>
+        <td>Present</td>
+    </tr>
+
+    <tr>
+        <td>S102</td>
+        <td>Priya Devi</td>
+        <td>Leave</td>
+    </tr>
+
+    <tr>
+        <td>S103</td>
+        <td>Karthik</td>
+        <td>Present</td>
+    </tr>
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+record_id,staff_id,staff_name,date,status,leave_type,days_taken,balance_remaining,risk
+1,S101,Ravi Kumar,2026-01-01,Present,None,0,12,No
+2,S102,Priya Devi,2026-01-02,Leave,Sick,2,10,No
+3,S103,Karthik,2026-01-03,Present,None,0,12,No
+4,S104,Anitha,2026-01-04,Leave,Casual,4,8,No
+5,S105,Arun Kumar,2026-01-05,Leave,Sick,10,2,Yes
