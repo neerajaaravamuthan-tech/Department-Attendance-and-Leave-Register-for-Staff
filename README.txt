@@ -20,3 +20,6 @@ FEATURES:
 
 OUTPUT:
 The system predicts whether a staff member is at risk based on leave days taken and leave balance remaining.
+
+DEMO VIDEO:
+https://1drv.ms/v/c/9b364a1d21a71fc5/IQC6gQba1QOiTJLzXKTE6pZAAWEGRhzHtM-_9gC-vsP_3PA?e=CMcyva
