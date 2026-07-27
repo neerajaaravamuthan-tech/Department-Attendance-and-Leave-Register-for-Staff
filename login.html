@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Staff Login</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            text-align:center;
+            margin-top:100px;
+        }
+
+        .container{
+            width:300px;
+            margin:auto;
+            padding:20px;
+            border:1px solid #ccc;
+            border-radius:10px;
+        }
+
+        input{
+            width:90%;
+            padding:10px;
+            margin:10px;
+        }
+
+        button{
+            padding:10px 20px;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Staff Login</h2>
+
+    <input type="text" id="staffid" placeholder="Enter Staff ID">
+
+    <button onclick="login()">
+        Login
+    </button>
+    <br><br>
+    <a href="reset.html">Forgot Password?</a>
+    <p id="msg"></p>
+</div>
+
+<script>
+function login()
+{
+    document.getElementById("msg").innerHTML =
+    "If the account exists, login instructions have been sent.";
+
+    setTimeout(function(){
+        window.location.href = "index.html";
+    },2000);
+}
+</script>
+
+</body>
+</html>

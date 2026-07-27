@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Password Reset</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            text-align:center;
+            margin-top:100px;
+        }
+
+        .container{
+            width:350px;
+            margin:auto;
+            padding:20px;
+            border:1px solid #ccc;
+            border-radius:10px;
+        }
+
+        input{
+            width:90%;
+            padding:10px;
+            margin:10px;
+        }
+
+        button{
+            padding:10px 20px;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Password Reset</h2>
+
+    <input type="text" id="token" placeholder="Enter Reset Token">
+
+    <button onclick="verifyToken()">
+        Reset Password
+    </button>
+
+    <p id="result"></p>
+</div>
+
+<script>
+
+const validToken = "ABC123";
+let used = false;
+
+function verifyToken()
+{
+    let token = document.getElementById("token").value;
+
+    if(token !== validToken)
+    {
+        document.getElementById("result").innerHTML =
+        "This reset link has expired.";
+        return;
+    }
+
+    if(used)
+    {
+        document.getElementById("result").innerHTML =
+        "This reset link has already been used.";
+        return;
+    }
+
+    used = true;
+
+    document.getElementById("result").innerHTML =
+    "Password updated successfully.";
+}
+
+</script>
+
+</body>
+</html>
